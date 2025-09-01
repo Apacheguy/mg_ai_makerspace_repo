@@ -6,7 +6,7 @@
 
 ## <h1 align="center" id="heading"> 👋 Welcome to the AI Engineer Challenge</h1>
 
-## 🤖 Your First Vibe Coding LLM Application
+## 🤖 Your First Vibe Coding LLM Application (MG)
 
 > If you are a novice, and need a bit more help to get your dev environment off the ground, check out this [Setup Guide](docs/GIT_SETUP.md). This guide will walk you through the 'git' setup you need to get started.
 
